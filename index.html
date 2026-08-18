@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Portfolio of Ram Pujan Barhi — AI and software engineer, researcher, and educator.">
+<title>Ram Pujan Barhi — AI &amp; Software Engineer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Sora:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="mesh-canvas"></canvas>
+
+<!-- ================= NAVIGATION ================= -->
+<nav id="navbar">
+  <div class="logo-mark">
+    <svg viewBox="0 0 48 48" fill="none">
+      <defs>
+        <linearGradient id="lg1" x1="0" y1="0" x2="48" y2="48">
+          <stop offset="0%" stop-color="#b892ff"/>
+          <stop offset="100%" stop-color="#4fd1ff"/>
+        </linearGradient>
+      </defs>
+      <circle cx="10" cy="10" r="4" fill="url(#lg1)"/>
+      <circle cx="38" cy="10" r="4" fill="url(#lg1)"/>
+      <circle cx="24" cy="24" r="5" fill="url(#lg1)"/>
+      <circle cx="10" cy="38" r="4" fill="url(#lg1)"/>
+      <circle cx="38" cy="38" r="4" fill="url(#lg1)"/>
+      <path d="M10 10 L24 24 M38 10 L24 24 M10 38 L24 24 M38 38 L24 24" stroke="url(#lg1)" stroke-width="1.4" opacity="0.75"/>
+    </svg>
+    <div class="logo-text">RAM<span>.AI</span></div>
+  </div>
+  <ul class="nav-links">
+    <li><a href="#about" class="nav-link">About</a></li>
+    <li><a href="#projects" class="nav-link">Projects</a></li>
+    <li><a href="#experience" class="nav-link">Experience</a></li>
+    <li><a href="#stack" class="nav-link">Stack</a></li>
+  </ul>
+  <a href="mailto:contact@rampujanbarhi.com" class="nav-btn glass">Contact Me</a>
+</nav>
+
+<!-- ================= HERO SECTION ================= -->
+<section class="hero" id="hero">
+  <div class="hero-eyebrow">// Welcome to My Portfolio</div>
+  <h1 class="hero-title">RAM PUJAN BARHI</h1>
+  <p class="hero-sub">Exploring <b>AI</b>, <span class="accent">ML</span> &amp; <b>Data Science</b></p>
+
+  <div class="icon-row">
+    <div class="icon-orb" data-tooltip="Neural Networks &amp; Deep Learning">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="5" r="2"/><circle cx="6" cy="12" r="2"/><circle cx="18" cy="12" r="2"/><circle cx="12" cy="19" r="2"/><path d="M12 7v3M6 14l4 3M18 14l-4 3M8 12h8"/></svg>
+    </div>
+    <div class="icon-orb" data-tooltip="Big Data &amp; SQL Pipelines">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12c0 1.7 3.6 3 8 3s8-1.3 8-3"/></svg>
+    </div>
+    <div class="icon-orb" data-tooltip="Automated Agent Workflows">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg>
+    </div>
+    <div class="icon-orb" data-tooltip="High Performance Algorithms">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg>
+    </div>
+  </div>
+
+  <div class="role-tag glass">Graduate AI Engineer <span class="dot">|</span> Building Intelligent Systems <span class="dot">•</span> Python <span class="dot">•</span> NLP <span class="dot">•</span> Deep Learning</div>
+
+  <div class="scroll-cue"><span>Scroll</span><div class="scroll-line"></div></div>
+</section>
+
+<!-- ================= ABOUT SECTION ================= -->
+<section id="about">
+  <div class="section-head reveal">
+    <div class="eyebrow">01 — About Me</div>
+    <h2 class="section-title">The Human Behind the Model</h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-photo-wrap reveal">
+      <div class="photo-ring">
+        <div class="photo-inner">
+          <img src="profile.jpg" alt="Ram Pujan Barhi" class="profile-img">
+        </div>
+      </div>
+      <div class="micro-cards">
+        <div class="micro-card glass"><span class="pulse-dot"></span>Fluent in algorithms</div>
+        <div class="micro-card glass"><span class="pulse-dot"></span>Powered by caffeine</div>
+        <div class="micro-card glass"><span class="pulse-dot"></span>Passionate about AI</div>
+      </div>
+    </div>
+
+    <div class="about-content reveal">
+      <p class="about-lead">Graduate AI Engineer passionate about building intelligent systems.</p>
+      <div class="about-body">
+        <p>I work across Python, LangChain, retrieval-augmented generation (RAG), LLM integration, and workflow automation. With a solid engineering foundation, I bring both theoretical depth and practical execution to complex data challenges.</p>
+        <p>I completed my M.Sc. in Computer Science from UET Lahore with a CGPA of 3.925/4.0, following a B.Sc. in Electrical Engineering. My work spans generative NLP models, sentiment classification, multi-agent frameworks, and data visualization dashboards.</p>
+        <p>Alongside software engineering, I have dedicated nearly four years to teaching Python, C, data structures, operating systems, and machine learning, empowering students and researchers to master core concepts.</p>
+      </div>
+      <div class="about-quote glass">
+        <div class="quote-symbol">“</div>
+        <p>Engineering the future with AI, one neural network at a time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FEATURED PROJECTS ================= -->
+<section id="projects">
+  <div class="section-head reveal">
+    <div class="eyebrow">02 — Featured Work</div>
+    <h2 class="section-title">Featured Projects</h2>
+    <p class="section-sub">Interactive gallery showcasing AI/ML projects that push the boundaries of what's possible.</p>
+  </div>
+
+  <!-- Category Filter Tabs -->
+  <div class="project-filters reveal">
+    <button class="filter-btn active" data-filter="all">All Projects</button>
+    <button class="filter-btn" data-filter="nlp">AI &amp; NLP</button>
+    <button class="filter-btn" data-filter="agent">Agents &amp; Algorithms</button>
+    <button class="filter-btn" data-filter="data">Data &amp; RAG</button>
+  </div>
+
+  <div class="project-grid">
+    <!-- Card 1: What Are You Craving? / NepSentAI -->
+    <div class="project-card glass reveal" data-category="nlp">
+      <div class="project-header">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8"/><path d="M8 13h6"/></svg>
+        </div>
+        <span class="category-badge">AI / NLP</span>
+      </div>
+      <h3>NepSentAI &amp; Recipe Crave AI</h3>
+      <p>Generative-AI-assisted sentiment classification engine for social media text along with an LLM-powered recipe recommendation system tailored for smart dietary preferences.</p>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">LangChain</span>
+        <span class="tag">Streamlit</span>
+        <span class="tag">OpenAI</span>
+        <span class="tag">Transformers</span>
+      </div>
+    </div>
+
+    <!-- Card 2: Butter Bot Explorer & Multi-Agent AI System -->
+    <div class="project-card glass reveal" data-category="agent">
+      <div class="project-header">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+        </div>
+        <span class="category-badge">Agentic AI</span>
+      </div>
+      <h3>Butter Bot Explorer &amp; Multi-Agent System</h3>
+      <p>AI agent pathfinding simulation built with graph search algorithms, alongside a multi-agent orchestration architecture providing operational visibility and automated decision loops.</p>
+      <div class="tag-row">
+        <span class="tag">Python</span>
+        <span class="tag">A* Algorithm</span>
+        <span class="tag">Pygame</span>
+        <span class="tag">Agentic AI</span>
+        <span class="tag">Dashboards</span>
+      </div>
+    </div>
+
+    <!-- Card 3: London Airbnb Analysis & RAG Pipelines -->
+    <div class="project-card glass reveal" data-category="data">
+      <div class="project-header">
+        <div class="project-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l4-6 4 3 5-8"/></svg>
+        </div>
+        <span class="category-badge">Data Science</span>
+      </div>
+      <h3>London Airbnb Market Analysis &amp; RAG</h3>
+      <p>Interactive Power BI and Python analytics dashboard analyzing rental pricing trends, geographic clusters, demand forecasting, and integrated retrieval-augmented generation pipelines.</p>
+      <div class="tag-row">
+        <span class="tag">Power BI</span>
+        <span class="tag">Python</span>
+        <span class="tag">Pandas</span>
+        <span class="tag">Data Viz</span>
+        <span class="tag">LangChain</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE TIMELINE ================= -->
+<section id="experience">
+  <div class="section-head reveal">
+    <div class="eyebrow">03 — Career Path</div>
+    <h2 class="section-title">Experience Timeline</h2>
+    <p class="section-sub">A track record of engineering intelligent solutions, research, and data analytics.</p>
+  </div>
+
+  <div class="timeline">
+    <!-- Entry 1 -->
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-card glass">
+        <span class="t-date">CURRENT</span>
+        <span class="t-role">AI &amp; Software Engineer</span>
+        <span class="t-company">Independent Projects &amp; Client Solutions</span>
+        <ul>
+          <li>Engineers LLM, RAG, and NLP workflows for enterprise automation.</li>
+          <li>Architects multi-agent decision pipelines and interactive monitoring dashboards.</li>
+          <li>Translates raw business data into high-accuracy predictive ML models.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">LangChain</span><span class="tag">RAG</span><span class="tag">Transformers</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Entry 2 -->
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-card glass">
+        <span class="t-date">MAR 2024 – JUN 2024</span>
+        <span class="t-role">Data Analyst</span>
+        <span class="t-company">University of West London</span>
+        <ul>
+          <li>Analyzed complex datasets to extract actionable operational insights and trend models.</li>
+          <li>Developed automated visualization dashboards using Power BI and Python.</li>
+          <li>Collaborated with academic researchers on data pipelines and statistical validation.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Power BI</span><span class="tag">Python</span><span class="tag">SQL</span><span class="tag">Data Viz</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Entry 3 -->
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-card glass">
+        <span class="t-date">SEP 2021 – JAN 2022</span>
+        <span class="t-role">Data Analyst Intern</span>
+        <span class="t-company">Protrainy</span>
+        <ul>
+          <li>Cleaned, processed, and evaluated multi-source relational databases for analytics reporting.</li>
+          <li>Constructed exploratory data analysis (EDA) scripts using Pandas and Seaborn.</li>
+          <li>Optimized SQL queries, improving reporting query speeds by 30%.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">SQL</span><span class="tag">EDA</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Entry 4 -->
+    <div class="t-item reveal">
+      <div class="t-dot"></div>
+      <div class="t-card glass">
+        <span class="t-date">4 YEARS</span>
+        <span class="t-role">Teaching Assistant &amp; CS Tutor</span>
+        <span class="t-company">UET Lahore &amp; Independent Instruction</span>
+        <ul>
+          <li>Taught Python, C, data structures &amp; algorithms, operating systems, and ML.</li>
+          <li>Mentored students through hands-on coding assignments and algorithm analysis.</li>
+        </ul>
+        <div class="tag-row">
+          <span class="tag">Python</span><span class="tag">C</span><span class="tag">DSA</span><span class="tag">Machine Learning</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= TECH STACK (METERED) ================= -->
+<section id="stack">
+  <div class="section-head reveal">
+    <div class="eyebrow">04 — Toolkit</div>
+    <h2 class="section-title">Tech Stack</h2>
+    <p class="section-sub">Metered proficiency across programming languages, AI/ML frameworks, data tools, and platforms.</p>
+  </div>
+
+  <div class="stack-grid">
+    <!-- Category 1 -->
+    <div class="stack-card glass reveal">
+      <h4>Programming Languages</h4>
+      <div class="skill-row"><div class="skill-label"><span>Python</span><span>95%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="95"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>SQL</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="90"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>JavaScript</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>R</span><span>80%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="80"></div></div></div>
+    </div>
+
+    <!-- Category 2 -->
+    <div class="stack-card glass reveal">
+      <h4>AI / ML Frameworks</h4>
+      <div class="skill-row"><div class="skill-label"><span>TensorFlow</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="90"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>PyTorch</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>Scikit-learn</span><span>95%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="95"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>Hugging Face &amp; NLP</span><span>88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div></div>
+    </div>
+
+    <!-- Category 3 -->
+    <div class="stack-card glass reveal">
+      <h4>Data &amp; Visualization</h4>
+      <div class="skill-row"><div class="skill-label"><span>Power BI</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="90"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>Pandas &amp; NumPy</span><span>92%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="92"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>Data Viz (Plotly/Seaborn)</span><span>88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>Data Pipelines &amp; ETL</span><span>85%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="85"></div></div></div>
+    </div>
+
+    <!-- Category 4 -->
+    <div class="stack-card glass reveal">
+      <h4>Tools &amp; Platforms</h4>
+      <div class="skill-row"><div class="skill-label"><span>Git &amp; GitHub</span><span>92%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="92"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>LangChain &amp; Vector DBs</span><span>88%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="88"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>Streamlit &amp; APIs</span><span>86%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="86"></div></div></div>
+      <div class="skill-row"><div class="skill-label"><span>LaTeX &amp; Academic Research</span><span>90%</span></div><div class="skill-bar-track"><div class="skill-bar-fill" data-w="90"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="footer-links">
+    <a href="#" title="GitHub" aria-label="GitHub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></a>
+    <a href="#" title="LinkedIn" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/><path d="M10 9v12M10 13c0-2.2 1.8-4 4-4s4 1.8 4 4v8"/></svg></a>
+    <a href="mailto:contact@rampujanbarhi.com" title="Email" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg></a>
+  </div>
+  <p>© 2026 RAM PUJAN BARHI — Engineering intelligence with human context.</p>
+</footer>
+
+<button id="back-to-top" title="Back to Top" aria-label="Back to Top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<script src="script.js"></script>
+</body>
+</html>
